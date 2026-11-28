@@ -64,6 +64,16 @@ let customerList = [
 let customerList = JSON.parse(localStorage.getItem("customerList")) || [];
 
 function addCustomerOnAction() {
+    // alert("Add Customer");
+
+    let customer = {
+        id: document.getElementById("txtId").ariaValueMax,
+        name: document.getElementById("txtName").value,
+        age: document.getElementById("txtAge").value    
+        address: document.getElementById("txtAddress").value
+    }
+    customerList.push(customer);
+    localStorage.setItem("customerList", JSON.stringify(customerList));
     alert("Add customer");
 }
 
