@@ -1,13 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>JavaScript Practice</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
 </head>
 <body>
+    <center><h1>Customer Form</h1></center>
 
-    <h1 id="output"></h1>
+    <input type="text" placeholder="Customer ID" id="txtId">
+    <input type="text" placeholder="Customer Name" id="txtname">
+    <input type="text" placeholder="Customer Age" id="txtage">
+    <input type="text" placeholder="Customer Address" id="txtaddress">
+
+    <hr>
+
+    <input type="button" value="Add Customer" onclick="addCustomerOnAction()">
+    <input type="button" value="Search By ID" onclick="addCustomerOnAction()">
+    <input type="button" value="Delete By ID" onclick="deleteCustomerOnAction()">
+    <input type="button" value="Update By ID" onclick="updateCustomerOnAction()">
+    <input type="button" value="Clear Storage" onclick="clearStorageOnAction()">
+    <input type="button" value="Load Table" onclick="loadTableOnAction()">
+
+    <hr>
+
+    <table border="1" width="100%" id="tblCustomer" ></table>
+
 
     <script src="app.js"></script>
-
 </body>
 </html>
