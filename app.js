@@ -57,9 +57,38 @@ let customerList = [
     }
 ]
 
-localStorage.setItem("customerList", JSON.stringify(customerList));
+//localStorage.setItem("customerList", JSON.stringify(customerList));
 
+// -- CRUD operation using local storage --
 
+let customerList = JSON.parse(localStorage.getItem("customerList")) || [];
+
+function addCustomerOnAction() {
+    alert("Add customer");
+}
+
+function searchCustomerOnAction() {
+    alert("Search customer");
+}
+
+function updateCustomerOnAction() {
+    alert("Update customer");
+}
+
+function deleteCustomerOnAction() {
+    alert("Delete customer");
+}
+
+function updateCustomerOnAction() {
+    alert("Update customer");
+}
+
+function clearStorageOnAction() {
+    localStorage.clear();
+
+function loadTableOnAction() {
+    alert("Local storage cleared");
+}
 
 
 
